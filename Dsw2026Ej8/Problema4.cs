@@ -34,6 +34,8 @@ namespace Dsw2026Ej8
                     cantidadNotas++;
                 }
             }
+            if (cantidadNotas == 0) return 0;
+
             return (double)suma / cantidadNotas;
         }
     }
